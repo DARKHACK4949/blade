@@ -330,9 +330,9 @@ const buttonPadding: Record<
 };
 
 const buttonBorderRadius = {
-  xsmall: 'small',
-  small: 'small',
-  medium: 'small',
+  xsmall: 'medium',
+  small: 'medium',
+  medium: 'medium',
   large: 'medium',
 } as const;
 
